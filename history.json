@@ -6,7 +6,8 @@
     32,
     39,
     37,
-    85
+    85,
+    47
   ],
   "used_backgrounds": [
     "misty_forest.jpg",
@@ -24,7 +25,8 @@
     "desert_dunes.jpg",
     "cozy_rainy_window.jpg",
     "emerald_waterfall.jpg",
-    "city_twilight.jpg"
+    "city_twilight.jpg",
+    "twilight_leaf_silhouette.jpg"
   ],
   "used_audio": [
     "arcade_synthwave.mp3",
@@ -141,7 +143,8 @@
     "cinematic_satie_piano.mp3",
     "lofi_chillhop.mp3",
     "soft_ambient_serenade.wav",
-    "cinematic_satie_piano.mp3"
+    "cinematic_satie_piano.mp3",
+    "winter_celestial.mp3"
   ],
   "used_themes": [
     "ROYAL_AMETHYST",
@@ -261,9 +264,10 @@
     "DESERT_TERRACOTTA",
     "FROSTED_SILVER",
     "EMERALD_MINT",
-    "SUNSET_EMBER"
+    "SUNSET_EMBER",
+    "ROYAL_AMETHYST"
   ],
-  "last_posted_date": "2026-11-28 09:43:22 UTC",
+  "last_posted_date": "2026-11-28 21:38:28 UTC",
   "used_videos": [],
   "used_formats": [
     "SHORT_VIDEO",
@@ -382,6 +386,7 @@
     "SHORT_VIDEO",
     "SHORT_VIDEO",
     "VOICEOVER",
+    "SHORT_VIDEO",
     "SHORT_VIDEO",
     "SHORT_VIDEO",
     "SHORT_VIDEO"
