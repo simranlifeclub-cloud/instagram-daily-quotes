@@ -7,26 +7,11 @@
     39,
     37,
     85,
-    47
+    47,
+    83
   ],
   "used_backgrounds": [
-    "misty_forest.jpg",
-    "shimmering_ocean.jpg",
-    "sunset_clouds_beach.jpg",
-    "misty_mountain_ridge.jpg",
-    "minimalist_arch.jpg",
-    "tropical_green_foliage.jpg",
-    "golden_hour_trail.jpg",
-    "serene_sunrise.jpg",
-    "snowy_mountain_peak.jpg",
-    "golden_mountain.jpg",
-    "ocean_waves.jpg",
-    "starry_night.jpg",
-    "desert_dunes.jpg",
-    "cozy_rainy_window.jpg",
-    "emerald_waterfall.jpg",
-    "city_twilight.jpg",
-    "twilight_leaf_silhouette.jpg"
+    "ocean_waves.jpg"
   ],
   "used_audio": [
     "arcade_synthwave.mp3",
@@ -144,7 +129,8 @@
     "lofi_chillhop.mp3",
     "soft_ambient_serenade.wav",
     "cinematic_satie_piano.mp3",
-    "winter_celestial.mp3"
+    "winter_celestial.mp3",
+    "melodic_piano_rondo.mp3"
   ],
   "used_themes": [
     "ROYAL_AMETHYST",
@@ -265,9 +251,10 @@
     "FROSTED_SILVER",
     "EMERALD_MINT",
     "SUNSET_EMBER",
-    "ROYAL_AMETHYST"
+    "ROYAL_AMETHYST",
+    "CYAN_HORIZON"
   ],
-  "last_posted_date": "2026-11-28 21:38:28 UTC",
+  "last_posted_date": "2026-11-29 09:43:26 UTC",
   "used_videos": [],
   "used_formats": [
     "SHORT_VIDEO",
@@ -389,7 +376,8 @@
     "SHORT_VIDEO",
     "SHORT_VIDEO",
     "SHORT_VIDEO",
-    "SHORT_VIDEO"
+    "SHORT_VIDEO",
+    "VOICEOVER"
   ],
   "used_voices": [
     "Jenny (Uplifting, Clear, Confident)",
@@ -426,7 +414,8 @@
     "Swara (Hindi - Clear, Inspiring, Serene)",
     "Ryan (British, Sophisticated, Cinematic Wisdom)",
     "Madhur (Hindi - Warm, Deep, Grounded Motivational)",
-    "Swara (Hindi - Clear, Inspiring, Serene)"
+    "Swara (Hindi - Clear, Inspiring, Serene)",
+    "Madhur (Hindi - Warm, Deep, Grounded Motivational)"
   ],
   "youtube_shorts_ids": [
     "1PMvoR-s1ag",
