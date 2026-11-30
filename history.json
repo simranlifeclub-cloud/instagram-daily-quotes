@@ -9,11 +9,13 @@
     85,
     47,
     83,
-    18
+    18,
+    60
   ],
   "used_backgrounds": [
     "ocean_waves.jpg",
-    "golden_mountain.jpg"
+    "golden_mountain.jpg",
+    "golden_hour_trail.jpg"
   ],
   "used_audio": [
     "arcade_synthwave.mp3",
@@ -133,7 +135,8 @@
     "cinematic_satie_piano.mp3",
     "winter_celestial.mp3",
     "melodic_piano_rondo.mp3",
-    "cinematic_satie_piano.mp3"
+    "cinematic_satie_piano.mp3",
+    "melodic_piano_rondo.mp3"
   ],
   "used_themes": [
     "ROYAL_AMETHYST",
@@ -256,9 +259,10 @@
     "SUNSET_EMBER",
     "ROYAL_AMETHYST",
     "CYAN_HORIZON",
+    "GOLDEN_LUXURY",
     "GOLDEN_LUXURY"
   ],
-  "last_posted_date": "2026-11-29 21:40:32 UTC",
+  "last_posted_date": "2026-11-30 10:53:12 UTC",
   "used_videos": [],
   "used_formats": [
     "SHORT_VIDEO",
@@ -382,6 +386,7 @@
     "SHORT_VIDEO",
     "SHORT_VIDEO",
     "VOICEOVER",
+    "SHORT_VIDEO",
     "SHORT_VIDEO"
   ],
   "used_voices": [
