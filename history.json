@@ -13,7 +13,8 @@
     60,
     1,
     11,
-    42
+    42,
+    99
   ],
   "used_backgrounds": [
     "ocean_waves.jpg",
@@ -21,7 +22,8 @@
     "golden_hour_trail.jpg",
     "serene_sunrise.jpg",
     "sunset_clouds_beach.jpg",
-    "city_twilight.jpg"
+    "city_twilight.jpg",
+    "snowy_mountain_peak.jpg"
   ],
   "used_audio": [
     "arcade_synthwave.mp3",
@@ -145,7 +147,8 @@
     "melodic_piano_rondo.mp3",
     "cinematic_satie_piano.mp3",
     "winter_celestial.mp3",
-    "cinematic_satie_piano.mp3"
+    "cinematic_satie_piano.mp3",
+    "winter_celestial.mp3"
   ],
   "used_themes": [
     "ROYAL_AMETHYST",
@@ -272,9 +275,10 @@
     "GOLDEN_LUXURY",
     "GOLDEN_LUXURY",
     "SUNSET_EMBER",
-    "SUNSET_EMBER"
+    "SUNSET_EMBER",
+    "CYAN_HORIZON"
   ],
-  "last_posted_date": "2026-12-02 12:17:22 UTC",
+  "last_posted_date": "2026-12-02 23:40:27 UTC",
   "used_videos": [],
   "used_formats": [
     "SHORT_VIDEO",
@@ -401,6 +405,7 @@
     "SHORT_VIDEO",
     "SHORT_VIDEO",
     "VOICEOVER",
+    "SHORT_VIDEO",
     "SHORT_VIDEO",
     "SHORT_VIDEO"
   ],
