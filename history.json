@@ -14,7 +14,8 @@
     1,
     11,
     42,
-    99
+    99,
+    71
   ],
   "used_backgrounds": [
     "ocean_waves.jpg",
@@ -23,7 +24,8 @@
     "serene_sunrise.jpg",
     "sunset_clouds_beach.jpg",
     "city_twilight.jpg",
-    "snowy_mountain_peak.jpg"
+    "snowy_mountain_peak.jpg",
+    "twilight_leaf_silhouette.jpg"
   ],
   "used_audio": [
     "arcade_synthwave.mp3",
@@ -148,7 +150,8 @@
     "cinematic_satie_piano.mp3",
     "winter_celestial.mp3",
     "cinematic_satie_piano.mp3",
-    "winter_celestial.mp3"
+    "winter_celestial.mp3",
+    "soft_ambient_serenade.wav"
   ],
   "used_themes": [
     "ROYAL_AMETHYST",
@@ -276,9 +279,10 @@
     "GOLDEN_LUXURY",
     "SUNSET_EMBER",
     "SUNSET_EMBER",
-    "CYAN_HORIZON"
+    "CYAN_HORIZON",
+    "ROYAL_AMETHYST"
   ],
-  "last_posted_date": "2026-12-02 23:40:27 UTC",
+  "last_posted_date": "2026-12-03 16:22:29 UTC",
   "used_videos": [],
   "used_formats": [
     "SHORT_VIDEO",
@@ -407,7 +411,8 @@
     "VOICEOVER",
     "SHORT_VIDEO",
     "SHORT_VIDEO",
-    "SHORT_VIDEO"
+    "SHORT_VIDEO",
+    "VOICEOVER"
   ],
   "used_voices": [
     "Jenny (Uplifting, Clear, Confident)",
@@ -446,7 +451,8 @@
     "Madhur (Hindi - Warm, Deep, Grounded Motivational)",
     "Swara (Hindi - Clear, Inspiring, Serene)",
     "Madhur (Hindi - Warm, Deep, Grounded Motivational)",
-    "Eric (Warm, Inspiring, Grounded)"
+    "Eric (Warm, Inspiring, Grounded)",
+    "Madhur (Hindi - Warm, Deep, Grounded Motivational)"
   ],
   "youtube_shorts_ids": [
     "1PMvoR-s1ag",
