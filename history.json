@@ -21,7 +21,8 @@
     55,
     2,
     86,
-    50
+    50,
+    59
   ],
   "used_backgrounds": [
     "ocean_waves.jpg",
@@ -37,7 +38,8 @@
     "cozy_rainy_window.jpg",
     "misty_forest.jpg",
     "starry_night.jpg",
-    "minimalist_arch.jpg"
+    "minimalist_arch.jpg",
+    "misty_mountain_ridge.jpg"
   ],
   "used_audio": [
     "arcade_synthwave.mp3",
@@ -169,7 +171,8 @@
     "lofi_chillhop.mp3",
     "soft_ambient_serenade.wav",
     "melodic_piano_rondo.mp3",
-    "lofi_chillhop.mp3"
+    "lofi_chillhop.mp3",
+    "soft_ambient_serenade.wav"
   ],
   "used_themes": [
     "ROYAL_AMETHYST",
@@ -304,9 +307,10 @@
     "FROSTED_SILVER",
     "EMERALD_MINT",
     "ROYAL_AMETHYST",
-    "FROSTED_SILVER"
+    "FROSTED_SILVER",
+    "EMERALD_MINT"
   ],
-  "last_posted_date": "2026-12-06 21:39:19 UTC",
+  "last_posted_date": "2026-12-07 10:53:19 UTC",
   "used_videos": [],
   "used_formats": [
     "SHORT_VIDEO",
@@ -441,6 +445,7 @@
     "SHORT_VIDEO",
     "SHORT_VIDEO",
     "VOICEOVER",
+    "SHORT_VIDEO",
     "SHORT_VIDEO",
     "SHORT_VIDEO"
   ],
