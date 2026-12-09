@@ -24,26 +24,11 @@
     50,
     59,
     69,
-    95
+    95,
+    52
   ],
   "used_backgrounds": [
-    "ocean_waves.jpg",
-    "golden_mountain.jpg",
-    "golden_hour_trail.jpg",
-    "serene_sunrise.jpg",
-    "sunset_clouds_beach.jpg",
-    "city_twilight.jpg",
-    "snowy_mountain_peak.jpg",
-    "twilight_leaf_silhouette.jpg",
-    "tropical_green_foliage.jpg",
-    "shimmering_ocean.jpg",
-    "cozy_rainy_window.jpg",
-    "misty_forest.jpg",
-    "starry_night.jpg",
-    "minimalist_arch.jpg",
-    "misty_mountain_ridge.jpg",
-    "desert_dunes.jpg",
-    "emerald_waterfall.jpg"
+    "misty_forest.jpg"
   ],
   "used_audio": [
     "arcade_synthwave.mp3",
@@ -178,7 +163,8 @@
     "lofi_chillhop.mp3",
     "soft_ambient_serenade.wav",
     "cinematic_satie_piano.mp3",
-    "melodic_piano_rondo.mp3"
+    "melodic_piano_rondo.mp3",
+    "lofi_chillhop.mp3"
   ],
   "used_themes": [
     "ROYAL_AMETHYST",
@@ -316,9 +302,10 @@
     "FROSTED_SILVER",
     "EMERALD_MINT",
     "DESERT_TERRACOTTA",
+    "EMERALD_MINT",
     "EMERALD_MINT"
   ],
-  "last_posted_date": "2026-12-08 12:42:57 UTC",
+  "last_posted_date": "2026-12-09 00:40:09 UTC",
   "used_videos": [],
   "used_formats": [
     "SHORT_VIDEO",
@@ -457,7 +444,8 @@
     "SHORT_VIDEO",
     "SHORT_VIDEO",
     "SHORT_VIDEO",
-    "VOICEOVER"
+    "VOICEOVER",
+    "SHORT_VIDEO"
   ],
   "used_voices": [
     "Jenny (Uplifting, Clear, Confident)",
