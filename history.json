@@ -27,12 +27,14 @@
     95,
     52,
     10,
-    33
+    33,
+    46
   ],
   "used_backgrounds": [
     "misty_forest.jpg",
     "desert_dunes.jpg",
-    "shimmering_ocean.jpg"
+    "shimmering_ocean.jpg",
+    "city_twilight.jpg"
   ],
   "used_audio": [
     "arcade_synthwave.mp3",
@@ -170,7 +172,8 @@
     "melodic_piano_rondo.mp3",
     "lofi_chillhop.mp3",
     "soft_ambient_serenade.wav",
-    "melodic_piano_rondo.mp3"
+    "melodic_piano_rondo.mp3",
+    "cinematic_satie_piano.mp3"
   ],
   "used_themes": [
     "ROYAL_AMETHYST",
@@ -311,9 +314,10 @@
     "EMERALD_MINT",
     "EMERALD_MINT",
     "DESERT_TERRACOTTA",
-    "CYAN_HORIZON"
+    "CYAN_HORIZON",
+    "SUNSET_EMBER"
   ],
-  "last_posted_date": "2026-12-10 04:58:05 UTC",
+  "last_posted_date": "2026-12-10 16:12:48 UTC",
   "used_videos": [],
   "used_formats": [
     "SHORT_VIDEO",
@@ -455,7 +459,8 @@
     "VOICEOVER",
     "SHORT_VIDEO",
     "SHORT_VIDEO",
-    "SHORT_VIDEO"
+    "SHORT_VIDEO",
+    "VOICEOVER"
   ],
   "used_voices": [
     "Jenny (Uplifting, Clear, Confident)",
@@ -497,7 +502,8 @@
     "Eric (Warm, Inspiring, Grounded)",
     "Madhur (Hindi - Warm, Deep, Grounded Motivational)",
     "Jenny (Uplifting, Clear, Confident)",
-    "Madhur (Hindi - Warm, Deep, Grounded Motivational)"
+    "Madhur (Hindi - Warm, Deep, Grounded Motivational)",
+    "Swara (Hindi - Clear, Inspiring, Serene)"
   ],
   "youtube_shorts_ids": [
     "1PMvoR-s1ag",
