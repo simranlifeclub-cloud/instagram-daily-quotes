@@ -28,13 +28,15 @@
     52,
     10,
     33,
-    46
+    46,
+    67
   ],
   "used_backgrounds": [
     "misty_forest.jpg",
     "desert_dunes.jpg",
     "shimmering_ocean.jpg",
-    "city_twilight.jpg"
+    "city_twilight.jpg",
+    "serene_sunrise.jpg"
   ],
   "used_audio": [
     "arcade_synthwave.mp3",
@@ -173,7 +175,8 @@
     "lofi_chillhop.mp3",
     "soft_ambient_serenade.wav",
     "melodic_piano_rondo.mp3",
-    "cinematic_satie_piano.mp3"
+    "cinematic_satie_piano.mp3",
+    "soft_ambient_serenade.wav"
   ],
   "used_themes": [
     "ROYAL_AMETHYST",
@@ -315,9 +318,10 @@
     "EMERALD_MINT",
     "DESERT_TERRACOTTA",
     "CYAN_HORIZON",
-    "SUNSET_EMBER"
+    "SUNSET_EMBER",
+    "GOLDEN_LUXURY"
   ],
-  "last_posted_date": "2026-12-10 16:12:48 UTC",
+  "last_posted_date": "2026-12-11 07:03:12 UTC",
   "used_videos": [],
   "used_formats": [
     "SHORT_VIDEO",
@@ -460,7 +464,8 @@
     "SHORT_VIDEO",
     "SHORT_VIDEO",
     "SHORT_VIDEO",
-    "VOICEOVER"
+    "VOICEOVER",
+    "SHORT_VIDEO"
   ],
   "used_voices": [
     "Jenny (Uplifting, Clear, Confident)",
