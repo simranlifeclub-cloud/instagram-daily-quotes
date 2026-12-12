@@ -30,7 +30,8 @@
     33,
     46,
     67,
-    9
+    9,
+    53
   ],
   "used_backgrounds": [
     "misty_forest.jpg",
@@ -38,7 +39,8 @@
     "shimmering_ocean.jpg",
     "city_twilight.jpg",
     "serene_sunrise.jpg",
-    "golden_hour_trail.jpg"
+    "golden_hour_trail.jpg",
+    "golden_mountain.jpg"
   ],
   "used_audio": [
     "arcade_synthwave.mp3",
@@ -179,7 +181,8 @@
     "melodic_piano_rondo.mp3",
     "cinematic_satie_piano.mp3",
     "soft_ambient_serenade.wav",
-    "stoic_mindset.mp3"
+    "stoic_mindset.mp3",
+    "soft_ambient_serenade.wav"
   ],
   "used_themes": [
     "ROYAL_AMETHYST",
@@ -323,9 +326,10 @@
     "CYAN_HORIZON",
     "SUNSET_EMBER",
     "GOLDEN_LUXURY",
+    "GOLDEN_LUXURY",
     "GOLDEN_LUXURY"
   ],
-  "last_posted_date": "2026-12-11 17:30:06 UTC",
+  "last_posted_date": "2026-12-12 07:00:18 UTC",
   "used_videos": [],
   "used_formats": [
     "SHORT_VIDEO",
@@ -470,7 +474,8 @@
     "SHORT_VIDEO",
     "VOICEOVER",
     "SHORT_VIDEO",
-    "VOICEOVER"
+    "VOICEOVER",
+    "SHORT_VIDEO"
   ],
   "used_voices": [
     "Jenny (Uplifting, Clear, Confident)",
